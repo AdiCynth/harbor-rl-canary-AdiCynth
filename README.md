@@ -1,6 +1,6 @@
 # Harbor RL Submission — Aditya Chaugala (<@AdiCynth>)
 
-## 1. Loom Walkthrough Video
+## 1. YouTube Walkthrough Video
 - **Video URL:** [Watch 5-Minute Walkthrough](https://youtu.be/LNHWPPqEW3Q)
   
 
