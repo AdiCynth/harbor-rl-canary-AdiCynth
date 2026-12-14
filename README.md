@@ -1,7 +1,7 @@
 # Harbor RL Submission — Aditya Chaugala (<@AdiCynth>)
 
 ## 1. Loom Walkthrough Video
-- **Video URL:** [Watch 5-Minute Walkthrough](https://drive.google.com/drive/folders/1P-Fx0OXw0UmvlqqbI32kiuHkcQKkecVn?usp=sharing)
+- **Video URL:** [Watch 5-Minute Walkthrough](https://youtu.be/LNHWPPqEW3Q)
   
 
 ## 2. Task & Calibration Summary
